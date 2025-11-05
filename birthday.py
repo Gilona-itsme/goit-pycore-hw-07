@@ -8,7 +8,7 @@ class Birthday(Field):
         try:
             self.value = datetime.strptime(value, DATE_FORMAT)
         except ValueError:
-            raise ValueError("Indalid date format. Use DD.MM.YYYY")
+            raise ValueError("Invalid date format. Use DD.MM.YYYY")
         
     def __str__(self):
          # Display date in readable form
